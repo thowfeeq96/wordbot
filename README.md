@@ -1,0 +1,2 @@
+# wordbot
+wordbot dictionary
